@@ -1,0 +1,25 @@
+*{
+    margin: 30;
+    padding: 20;
+    box-sizing: border-box;
+    color: black;
+    font-family: 'Times New Roman';
+    background-color: cadetblue;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 380px;
+    justify-content: center;
+    background-image: url('5296.jpg');
+  background-size: cover;
+  background-position: center 19px;
+  background-repeat: no-repeat;
+}
+ 
+ 
+button {
+     background-color: azure;
+     
+    
+}
+
+
